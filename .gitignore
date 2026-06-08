@@ -1,0 +1,79 @@
+```
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+ENV/
+env/
+.venv/
+.env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# Environment variables
+.env
+.env.local
+.env.*
+
+# Logs
+*.log
+
+# Coverage
+.coverage
+coverage/
+htmlcov/
+
+# Database
+*.sqlite
+*.db
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Backend specific
+lawshots-india/backend/__pycache__/
+lawshots-india/backend/venv/
+lawshots-india/backend/env/
+lawshots-india/backend/.env
+lawshots-india/backend/.env.*
+
+# AI Pipeline
+lawshots-india/ai_pipeline/__pycache__/
+lawshots-india/ai_pipeline/venv/
+lawshots-india/ai_pipeline/env/
+lawshots-india/ai_pipeline/.env
+lawshots-india/ai_pipeline/.env.*
+
+# Scrapers
+lawshots-india/scrapers/__pycache__/
+lawshots-india/scrapers/venv/
+lawshots-india/scrapers/env/
+lawshots-india/scrapers/.env
+lawshots-india/scrapers/.env.*
+```
